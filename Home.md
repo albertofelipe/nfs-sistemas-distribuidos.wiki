@@ -4,23 +4,23 @@ O **NFS** (Network File System) é um protocolo de sistema de arquivos distribu�
 
 ## O Que o NFS Oferece
 
-- **Acesso Transparente a Arquivos Remotos:**
+1. **Acesso Transparente a Arquivos Remotos:**
   - O NFS permite que um sistema cliente acesse arquivos remotos em um servidor como se estivessem localmente montados.
   - Os arquivos e diretórios podem ser acessados, lidos, gravados e executados de forma transparente.
 
-- **Desempenho e Eficiência:**
+2. **Desempenho e Eficiência:**
   - O NFS é projetado para ser eficiente e otimizado para operações de leitura e gravação em rede.
   - O uso de caching local ajuda a reduzir o tráfego de rede e melhora o desempenho.
 
-- **Simplicidade e Facilidade de Uso:**
+3. **Simplicidade e Facilidade de Uso:**
   - Facilita o compartilhamento de arquivos entre sistemas UNIX-like (Linux, BSD, Solaris, etc.) dentro de uma rede.
   - É fácil de configurar e usar, proporcionando uma experiência de acesso a arquivos semelhante à de um sistema de arquivos local.
 
-- **Compatibilidade e Flexibilidade:**
+4. **Compatibilidade e Flexibilidade:**
   - É compatível com uma ampla gama de sistemas operacionais e ambientes de rede.
   - Suporta várias versões e recursos, como controle de acesso, permissões de arquivo e montagem automática.
 
-- **Segurança:**
+5. **Segurança:**
   - Pode ser configurado com opções de segurança, como autenticação Kerberos e controle de acesso baseado em NFSv4.
 
 ## Uso Comum do NFS
