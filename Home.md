@@ -48,5 +48,5 @@ O **NFS** (Network File System) é um protocolo de sistema de arquivos distribu�
 
 O NFS é uma solução robusta e confiável para o compartilhamento de arquivos em redes, oferecendo acesso transparente a sistemas de arquivos remotos com desempenho eficiente e simplicidade de uso. É uma escolha popular para empresas que necessitam de armazenamento de dados centralizado e compartilhamento de recursos em rede.
 
-PRÓXIMA SEÇÃO: [Especifiações de Hardware Mínimos](https://github.com/albertofelipe/nfs-sistemas-distribuidos/wiki/2.-Especifica%C3%A7%C3%B5es-de-Hardware)
+PRÓXIMA SEÇÃO: [Especificações de Hardware](https://github.com/albertofelipe/nfs-sistemas-distribuidos/wiki/2.-Especifica%C3%A7%C3%B5es-de-Hardware)
 
