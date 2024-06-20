@@ -1,3 +1,12 @@
+![file](https://github.com/albertofelipe/windows-server-imp/assets/96255866/56c08189-b7bd-46be-8731-0c741b803d27)
+
+| **Instituto Federal de Educação, Ciência e Tecnologia do Maranhão** |
+| --- |
+| **Aluno 1:** Alberto Felipe Monteiro Sena |
+| **Aluno 2:** Thiago Lima Aquino |
+| **Disciplina:** Sistemas Distribuidos |
+| **Professor:** [Paulo Henrique Barbosa](https://github.com/agenteph) |
+
 # Introdução ao Serviço NFS (Network File System)
 
 O **NFS** (Network File System) é um protocolo de sistema de arquivos distribuído que permite a um usuário no computador cliente acessar arquivos em um servidor remoto da mesma forma como se estivessem localmente montados. Desenvolvido pela Sun Microsystems na década de 1980, o NFS é amplamente utilizado em redes locais (LANs) e ambientes de data centers para compartilhamento de arquivos entre sistemas UNIX-like.
